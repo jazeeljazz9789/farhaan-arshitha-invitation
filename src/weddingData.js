@@ -114,7 +114,7 @@ export const WEDDING_CONFIG = {
     submitText: "Send Response",
     contactPhone: "8825675702",
     notificationEmail: "",
-    googleScriptUrl: ""
+    googleScriptUrl: "https://script.google.com/macros/s/AKfycbxMnI5pRHbHmhbnkj6X-ITxi4hueC2b1kc-BWm69WJCw8tUk7jomMFc6zyG3hNwDbm2JQ/exec"
   },
   footer: {
     heading: "See You On 31-12-2026",
