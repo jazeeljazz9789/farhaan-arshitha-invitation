@@ -193,12 +193,12 @@
 
 /* Hero height accounts for sticky navbar & mobile dynamic browser bars */
 .hero-viewport-height {
-  min-height: calc(100vh - 5.5rem);
-  min-height: calc(100svh - 4.5rem);
+  min-height: calc(100vh - 4.5rem);
+  min-height: calc(100dvh - 3.6rem);
 }
 @media (min-width: 640px) {
   .hero-viewport-height {
-    min-height: calc(100vh - 4rem);
-    min-height: calc(100svh - 4rem);
+    min-height: calc(100vh - 3.85rem);
+    min-height: calc(100dvh - 3.85rem);
   }
 }
